@@ -1,106 +1,69 @@
 ﻿//Task 1
-// int lessonNumber = 5;
-// int totalLessons = 1;
+// int totalExercises = 8;
 
-// while (lessonNumber >= totalLessons) {
-//     Console.WriteLine($"Пара {lessonNumber}");
-//     lessonNumber--;
+// for (int number = totalExercises; number >= 1; number--) {
+//     Console.WriteLine($"Упражнение {number}");
 // }
 
-// Console.WriteLine("Пары закончились");
+// Console.WriteLine("Домашнее задание готово");
 
 // Task 2
-// Console.WriteLine("Введите оценки по одной, для завершения введите -1:");
-// int count = 0;
-// int grade = int.Parse(Console.ReadLine());
-
-// while (grade != -1) {
-//     Console.WriteLine($"Оценка принята: {grade}");
-//     count++;
-//     grade = int.Parse(Console.ReadLine());
+// for (int room = 5; room <= 50; room += 5) {
+//     Console.WriteLine($"Кабинет {room}");
 // }
-
-// Console.WriteLine("Ввод завершён");
-// Console.WriteLine($"Количество оценок: {count}");
 
 //Task 3
-// int sum = 0;
-// int count = 0;
+int totalWeeks = 3;
 
-// Console.WriteLine("Введите оценки, для завершения введите -1:");
-// int grade = int.Parse(Console.ReadLine());
-// int maxGrade = grade;
+for (int week = 1; week <= totalWeeks; week++) {
+    for (int day = 1; day <= 5; day++) {
+        Console.WriteLine($"Неделя {week}, день {day}");
+    }
 
-// while (grade != -1) {
-//     sum += grade;
-//     count++;
-
-//     if (grade > maxGrade) {
-//         maxGrade = grade;
-//     }
-
-//     grade = int.Parse(Console.ReadLine());
-// }
-
-// if (count > 0) {
-//     Console.WriteLine($"Средний балл: {(double)sum / count}");
-//     Console.WriteLine($"Наибольшая оценка: {maxGrade}");
-// } else {
-//     Console.WriteLine("Оценок не было введено");
-// }
+    Console.WriteLine("^_^");
+}
 
 //Task 4
-// string correctPassword = "qwerty123";
-// int failedAttempts = 0;
+int skipped = 0;
 
-// while (true) {
-//     Console.Write("Введите пароль от личного кабинета: ");
-//     string password = Console.ReadLine();
+for (int ticket = 1; ticket <= 30; ticket++) {
+    if (ticket == 4 || ticket == 12 || ticket == 19) {
+        skipped++;
+        continue;
+    }
 
-//     if (password == correctPassword) {
-//         Console.WriteLine("Доступ разрешён");
-//         Console.WriteLine($"Количество неудачных попыток: {failedAttempts}");
-//         break;
-//     }
-
-//     failedAttempts++;
-//     Console.WriteLine("Неверный пароль, попробуйте снова");
-// }
+    Console.WriteLine($"Первый доступный билет: {ticket}");
+    Console.WriteLine($"Количество пропущенных билетов: {skipped}");
+    break;
+}
 
 //Task 5
-// string answer;
+// for (; ; ) {
+//     Console.Write("Введите код группы (для выхода — «выход»): ");
+//     string groupCode = Console.ReadLine();
 
-// do {
-//     Console.Write("Введите дату посещения (например, 01.09): ");
-//     string date = Console.ReadLine();
-//     Console.WriteLine($"Запись добавлена: {date}");
-
-//     Console.Write("Добавить ещё одну запись? (да/нет): ");
-//     answer = Console.ReadLine();
-// } while (answer == "да");
-
-// Console.WriteLine("Дневник сохранён");
-
-//solo task A
-// int N = 7;
-// int i = 1;
-
-// while (i <= 10) {
-//     Console.WriteLine($"{N} * {i} = {N * i}");
-//     i++;
-// }
-
-// //solo task Г
-// while (true) 
-// {
-//     Console.Write("Введите целое число: ");
-//     int number = int.Parse(Console.ReadLine());
-
-//     if (number % 7 == 0) {
-//         Console.WriteLine("Найдено!");
+//     if (groupCode == "выход") {
 //         break;
 //     }
+
+//     Console.WriteLine($"Записан код группы: {groupCode}");
 // }
+
+// Console.WriteLine("Работа с журналом завершена");
+
+//task Б
+// for (int a = 100; a >= 0; a -= 10) {
+//     Console.WriteLine(a);
+// }
+
+// task B
+// for (int i = 1; i <= 9; i++) {
+//     for (int j = 1; j <= 9; j++) {
+//         Console.Write($"{i} * {j} = {i * j}\t");
+//     }
+//     Console.WriteLine();
+// }
+
 
 //Individual var 1
 // int Num = 30;
